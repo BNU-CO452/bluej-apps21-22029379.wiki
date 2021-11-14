@@ -66,7 +66,8 @@ Document your testing by selecting **View ->  Show Terminal** in BlueJ and then 
 
 *To be replaced by links to the students own text files*        
 
-[Tests Stage 1][Window terminal 1 stage]!(https://github.com/BNU-CO452/bluej-apps21-22029379/blob/master/app211-enrollments/tests/teststage01.txt)]
+[Tests Stage 1][Window terminal 1 stage]!(https://github.com/BNU-CO452/bluej-apps21-22029379/blob/master/app211-enrollments/tests/teststage01.txt)
+[screenshot 1stage]!(https://github.com/BNU-CO452/bluej-apps21-22029379/blob/master/app211-enrollments/tests/screenshorttest1.PNG)
 [Tests Stage 2](https://github.com/BNU-CO452-Derek/BlueJ-Apps21/blob/main/app211-enrollments/Tests02.txt)
 
 ## BlueJ UML Design
