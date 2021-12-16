@@ -74,6 +74,7 @@ Please watch this video [How to Create Class and Use Case Diagrams using Visual 
 
 ![UML: Class Diagram](https://github.com/BNU-CO452/bluej-apps21-22029379/blob/master/app214-stock/App%2004_Use%20Case%20Diagram1.jpg) 
 ![Diagram 2](https://github.com/BNU-CO452/bluej-apps21-22029379/blob/master/app214-stock/CO452_App%204%20Class%20Diagram%20.jpg)
+![stock List Diagram](https://github.com/BNU-CO452/bluej-apps21-22029379/blob/master/app214-stock/stock%20application%20class%20diagram.jpg)
 ## Testing
 
 ### Black Box Testing (10 marks)
